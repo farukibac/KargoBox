@@ -1,0 +1,26 @@
+.settings-grid { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:16px; align-items:start; }
+.settings-form { padding: 0 16px 16px; }
+.settings-form .modal-context:last-child { margin-bottom: 0; }
+.settings-form .dialog-actions { margin-top: 12px; }
+.file-button { cursor:pointer; position:relative; overflow:hidden; }
+.file-button input { position:absolute; opacity:0; inset:0; width:100%; height:100%; cursor:pointer; padding:0; }
+.file-button:focus-within { outline:2px solid #457ff4; outline-offset:2px; }
+.backup-check { display:flex; align-items:center; gap:7px; font-size:.9rem; margin-bottom:12px; }
+.backup-check input { min-height:auto; }
+.guide-grid { display:grid; grid-template-columns:minmax(155px, .8fr) minmax(0,1.2fr); gap:14px; }
+.guide-steps { list-style:none; padding:0; margin:0; display:grid; gap:3px; max-height:52vh; overflow:auto; }
+.guide-steps button { display:flex; gap:8px; align-items:center; color:#344b6a; background:#f6f8fc; border:0; border-radius:6px; width:100%; padding:6px 8px; text-align:left; font-size:.875rem; }
+.guide-steps button[aria-current] { background:#e7f0ff; color:#1f51a9; font-weight:650; }
+.guide-steps button span { flex:none; width:1.5rem; text-align:center; }
+.guide-details { border:1px solid var(--border); border-radius:8px; padding:13px; align-self:start; }
+.guide-details h3 { margin-bottom:6px; font-size:1.1rem; }
+.guide-details p, .guide-details dd { font-size:.89rem; line-height:1.5; }
+.guide-details dt { font-size:.8rem; color:var(--muted); }
+.guide-details dd { margin:3px 0 9px; }
+.brand > div, .sidebar-footer > div { min-width:0; }
+.brand strong, .sidebar-footer strong { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; display:block; }
+.breadcrumb .breadcrumb-company { color:var(--muted); overflow:hidden; max-width:110px; text-overflow:ellipsis; }
+.profile-text strong { max-width:140px; overflow:hidden; text-overflow:ellipsis; }
+.profile-popover .text-button { display:inline-block; margin-top:6px; }
+@media(max-width: 760px) { .settings-grid { grid-template-columns:minmax(0,1fr); } }
+@media(max-width: 570px) { .guide-grid { grid-template-columns:minmax(0,1fr); } .guide-steps { max-height:24vh; } }

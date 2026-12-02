@@ -1,0 +1,10 @@
+export const channels = ['Google Ads', 'Instagram', 'LinkedIn', 'E-posta pazarlaması', 'Doğrudan pazarlama', 'İş ortaklıkları']
+export const sources = [...channels, 'Organik', 'Tavsiye']
+export const stages = ['Yeni Müşteri', 'İlk İletişim', 'Görüşme', 'Teklif Hazırlandı', 'Onay Bekliyor', 'Kazanıldı', 'Kaybedildi']
+export const won = stages[5]
+export const lost = stages[6]
+export const campaignStatuses = ['Planlandı', 'Aktif', 'Duraklatıldı', 'Tamamlandı']
+export const customerTypes = ['Bireysel', 'Kurumsal']
+export const customerStatuses = ['Potansiyel', 'Aktif', 'Pasif']
+export const quoteStatuses = ['Taslak', 'Gönderildi', 'Onaylandı', 'Reddedildi']
+

@@ -1,0 +1,32 @@
+.labeled-filters { align-items: end; }
+.labeled-filters label { display: grid; gap: 5px; min-width: min(130px, 100%); max-width: 100%; color: #344b6a; font-size: .875rem; font-weight: 600; }
+.labeled-filters input, .labeled-filters select { max-width: 100%; }
+.report-document { min-width: 0; display: grid; gap: 14px; }
+.report-header { display: flex; align-items: center; gap: 10px; padding: 4px 0 0; }
+.report-header small { display: block; margin-bottom: 2px; }
+.report-header h2 { font-size: 1.35rem; }
+.report-filters { display: flex; flex-wrap: wrap; gap: 9px 20px; margin: 0; }
+.report-filters dt { color: var(--muted); font-size: .8rem; }
+.report-filters dd { margin: 3px 0 0; font-weight: 600; font-size: .9rem; }
+.report-method { background: #e9f1fe; border-radius: 8px; padding: 9px 11px; color: #314e77; line-height: 1.45; font-size: .875rem; }
+.report-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr)); gap: 8px; }
+.report-metrics div { border: 1px solid var(--border); background: #fff; border-radius: 8px; padding: 10px; display: grid; gap: 3px; }
+.report-metrics span { color: var(--muted); font-size: .85rem; }
+.report-metrics strong { font-variant-numeric: tabular-nums; font-size: 1.13rem; overflow-wrap: anywhere; }
+@media print {
+  body:has(.report-document) { background: white; font-size: 10pt; }
+  body:has(.report-document) .sidebar,
+  body:has(.report-document) .topbar,
+  body:has(.report-document) main > :not(.report-document) { display: none !important; }
+  body:has(.report-document) .workspace { margin: 0; }
+  body:has(.report-document) main { display: block; padding: 0; }
+  .report-document { display: block; color: #14223a; print-color-adjust: exact; }
+  .report-document > * { margin-bottom: 10px; }
+  .report-document .panel { box-shadow: none; }
+  .report-document .table-scroll { overflow: visible; }
+  .report-document table { font-size: 9pt; table-layout: auto; }
+  .report-document td, .report-document th { white-space: normal; padding: 4px; }
+  .report-document thead { display: table-header-group; }
+  .report-document .panel-heading { break-after: avoid; }
+  .report-document tr, .report-metrics div, .report-header { break-inside: avoid; }
+}
